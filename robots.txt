@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /404.html
+
+User-agent: Baiduspider
+Allow: /
+Crawl-delay: 1
+
+Sitemap: https://9gmcq.github.io/sitemap.xml
